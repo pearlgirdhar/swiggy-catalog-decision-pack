@@ -1,3 +1,0 @@
-restaurants_raw.csv rows = 1665
-sum of monthly_orders = 538485
-sum of price_for_two = 800700
