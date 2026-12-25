@@ -145,13 +145,3 @@ calculation, repository setup and documentation.
 The scripts were executed by the project author,
 and the reported results were checked against
 the generated outputs.
-
-## Project Progress
-
-- [x] Part A: Frame the Decision and Build the Data Foundation
-- [ ] Part B: Diagnostic Analysis
-- [ ] Part C: Decision Analysis
-- [ ] Part D: AI and Business Communication
-
-This README will be updated as the remaining
-parts of the project are completed.
