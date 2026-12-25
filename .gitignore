@@ -1,0 +1,16 @@
+# Generated datasets
+data/
+outputs/restaurants_clean.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+
+# Credentials and environment files
+.env
